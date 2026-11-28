@@ -1,4 +1,7 @@
 # Source data. Format: "#YYYY-MM-DD" sets the date, rows are TEAM|PLAYER|TRANSACTION|SOURCE (c=CBS Sports, e=ESPN)
+#2026-11-25
+BAL|Luis Robert|Signed as Free Agent (2027)(one-year contract)|c
+CLE|Kris Bubic|Signed as Free Agent (2027)(one-year contract)|c
 #2026-11-19
 ATH|Luke Little|Signed to a Minor League Contract|c
 ATH|Wilkin Ramos|Signed to a Minor League Contract|c
